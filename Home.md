@@ -1,1 +1,1 @@
-Welcome to the SadieEmulator wiki!
+![](https://i.imgur.com/4XNDVHB.png)
