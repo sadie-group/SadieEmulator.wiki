@@ -1,47 +1,64 @@
-One of the quickest and easiest ways to get up and running with Sadie is by using our [compose](https://github.com/project-sadie/compose) repository.
+# Sadie Setup Guide
 
-This includes everything you need for a fully fledged hotel.
+One of the easiest (and quickest) ways to get up and running with **Sadie** is by using our [compose repository](https://github.com/project-sadie/compose).
 
-### Services Included
-* API backend
-* WWW / CMS (frontend)
-* Emulator (server)
-* Client (nitro)
-* Database (mysql)
+This includes everything you need for a fully-fledged hotel environment.
 
+---
 
-### Step 1: Prepare your environment
+## 🧩 Services Included
 
-On Linux
-```
+- **API backend**
+- **WWW / CMS (frontend)**
+- **Emulator (server)**
+- **Client (Nitro)**
+- **Database (MySQL)**
+
+---
+
+## ⚙️ Step 1: Prepare Your Environment
+
+### On Linux
+```bash
 git clone https://github.com/project-sadie/compose
 cd compose
-sudo chmod +X ./cloneRepos
+sudo chmod +x ./cloneRepos
 ./cloneRepos
 ```
 
-On Windows, you should be able to just use git bash and 
-```
+### On Windows  
+Use Git Bash to run:
+```bash
 git clone https://github.com/project-sadie/compose
 cd compose
 ./cloneRepos
 ```
 
-### Step 2: Configuration
+---
 
-We need to make sure our config is correct before starting docker.
+## 🛠️ Step 2: Configuration
 
-We recommend you check the following:
-* appsettings.json (in SadieEmulator)
-* .env (in www)
-* .env (in api)
+Before starting Docker, make sure your configuration files are correctly set up.
 
-In nitro-react 
-* public/render-config.json
-* public/ui-config.json
+### Check the following files:
+- `SadieEmulator/appsettings.json`
+- `www/.env`
+- `api/.env`
 
-You may need to rename these first to remove the .example suffix.
+### In `nitro-react`, check:
+- `public/render-config.json`
+- `public/ui-config.json`
 
-## Step 3: Start Docker
+> ⚠️ **Note:** Some of these files may have a `.example` suffix — make sure to rename them accordingly (e.g., `appsettings.json.example` ➝ `appsettings.json`).
 
-Run `docker-compose up` and you should have a fully working hotel.
+---
+
+## 🚀 Step 3: Start Docker
+
+To start all services, run:
+
+```bash
+docker-compose up
+```
+
+You should now have a fully working hotel running locally.
